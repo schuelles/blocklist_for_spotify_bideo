@@ -1,0 +1,37 @@
+# ==============================
+# Ubuntu APT repositories
+# ==============================
+(\.|^)archive\.ubuntu\.com$
+(\.|^)security\.ubuntu\.com$
+
+# ==============================
+# Regional mirrors (optional but recommended)
+# ==============================
+(\.|^)us\.archive\.ubuntu\.com$
+(\.|^)eu\.archive\.ubuntu\.com$
+(\.|^)mirrors\.edge\.kernel\.org$
+
+# ==============================
+# Snap packages (only if you use snap)
+# ==============================
+(\.|^)api\.snapcraft\.io$
+(\.|^)dashboard\.snapcraft\.io$
+(\.|^)login\.ubuntu\.com$
+
+# ==============================
+# Package signing keys
+# ==============================
+(\.|^)keyserver\.ubuntu\.com$
+(\.|^)keys\.openpgp\.org$
+
+# ==============================
+# Time synchronization (important for TLS)
+# ==============================
+(\.|^)ntp\.ubuntu\.com$
+(\.|^)pool\.ntp\.org$
+
+# ==============================
+# Common CDNs used by Ubuntu packages
+# ==============================
+(\.|^)cloudfront\.net$
+(\.|^)akamaized\.net$
